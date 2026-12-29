@@ -1,0 +1,26 @@
+{
+  "name": "screen-drama-starter",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test tools/test.mjs",
+    "prepareFilm": "node tools/prepare.mjs",
+    "studio": "node tools/prepare.mjs && remotion studio src/index.jsx",
+    "proof": "node tools/prepare.mjs && node tools/render.mjs --proof",
+    "render": "node tools/prepare.mjs && node tools/render.mjs",
+    "check": "node tools/check.mjs",
+    "film": "npm run render && npm run check"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.552",
+    "@remotion/renderer": "4.0.552",
+    "@remotion/bundler": "4.0.552",
+    "remotion": "4.0.552",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  }
+}

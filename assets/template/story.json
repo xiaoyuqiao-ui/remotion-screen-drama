@@ -1,0 +1,159 @@
+{
+  "title": "留两个座",
+  "year": 2008,
+  "fps": 30,
+  "sound": true,
+  "disclosure": "虚构故事 · 含 AI 生成内容",
+  "people": {
+    "me": {
+      "name": "小满",
+      "signature": "夏天的第一场演出"
+    },
+    "peer": {
+      "name": "老爸",
+      "signature": "修鞋，配钥匙。周日也开门。"
+    },
+    "guide": {
+      "name": "星河",
+      "signature": "随身词典 · 写作助手"
+    }
+  },
+  "scenes": [
+    {
+      "kind": "title",
+      "duration": 3.5,
+      "name": "邀约",
+      "text": "第一次上台前，\n我把邀请删了三遍。"
+    },
+    {
+      "kind": "device",
+      "name": "彩排",
+      "time": "19:56",
+      "duration": 7.5,
+      "word": "rehearsal",
+      "meaning": "n. 排练；预演",
+      "boot": 2.5,
+      "active": "guide",
+      "events": [
+        {
+          "at": 2.5,
+          "kind": "say",
+          "who": "me",
+          "text": "爸要是听见我唱跑调呢？"
+        },
+        {
+          "at": 4.8,
+          "kind": "say",
+          "who": "guide",
+          "text": "那你小时候，\n谁听你唱了一百遍？"
+        }
+      ]
+    },
+    {
+      "kind": "desktop",
+      "name": "发送前",
+      "duration": 25,
+      "time": "20:11",
+      "dual": 1.7,
+      "active": "peer",
+      "events": [
+        {
+          "at": 0,
+          "kind": "say",
+          "who": "guide",
+          "text": "谁听你唱了一百遍？",
+          "quiet": true
+        },
+        {
+          "at": 2.3,
+          "kind": "type",
+          "text": "爸，在吗？",
+          "duration": 0.76
+        },
+        {
+          "at": 3.4,
+          "kind": "erase",
+          "duration": 0.44
+        },
+        {
+          "at": 4.1,
+          "kind": "type",
+          "text": "明天忙不忙",
+          "duration": 0.86
+        },
+        {
+          "at": 5.23,
+          "kind": "erase",
+          "duration": 0.42
+        },
+        {
+          "at": 6,
+          "kind": "type",
+          "text": "我这儿多张票。",
+          "duration": 1.15
+        },
+        {
+          "at": 7.6,
+          "kind": "erase",
+          "duration": 0.51
+        },
+        {
+          "at": 8.35,
+          "kind": "focus",
+          "who": "guide"
+        },
+        {
+          "at": 8.55,
+          "kind": "say",
+          "who": "guide",
+          "text": "那是你多出来的票，\n还是特意给他留的？",
+          "shake": true
+        },
+        {
+          "at": 11.4,
+          "kind": "focus",
+          "who": "peer"
+        },
+        {
+          "at": 11.95,
+          "kind": "type",
+          "text": "爸，明晚我第一次登台。",
+          "duration": 1.76
+        },
+        {
+          "at": 14.21,
+          "kind": "type",
+          "text": "\n我给你留了第一排。",
+          "duration": 1.52
+        },
+        {
+          "at": 16.45,
+          "kind": "send"
+        },
+        {
+          "at": 16.97,
+          "kind": "typing",
+          "duration": 1.02
+        },
+        {
+          "at": 18.61,
+          "kind": "typing",
+          "duration": 1.15
+        },
+        {
+          "at": 19.85,
+          "kind": "say",
+          "who": "peer",
+          "text": "留两个座。"
+        },
+        {
+          "at": 21.52,
+          "kind": "say",
+          "who": "peer",
+          "text": "你妈说，她要坐过道边。\n好站起来给你鼓掌。",
+          "highlight": true
+        }
+      ]
+    }
+  ]
+}
