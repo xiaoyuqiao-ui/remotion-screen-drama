@@ -1,0 +1,4 @@
+interface:
+  display_name: "Remotion 屏幕短剧"
+  short_description: "用电子词典、复古聊天双窗与逐字删改制作可编辑的竖屏短剧"
+  default_prompt: "请用 $remotion-screen-drama 将我的故事制作成一部有打字、停顿与回信的竖屏短剧，交付可编辑工程和成片。"
