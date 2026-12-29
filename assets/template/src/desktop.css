@@ -1,0 +1,443 @@
+.screen-desktop {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  line-height: 1.32;
+  font-variant-numeric: tabular-nums;
+  background: linear-gradient(#0764cd, #49a8fc 32%, #ade3ff 61%, #eef9ff 82%);
+}
+.screen-desktop * {
+  box-sizing: border-box;
+}
+.screen-desktop .taskbar,
+.screen-desktop .taskbar > div,
+.screen-desktop .player-lcd,
+.screen-desktop .win-bar,
+.screen-desktop .win-ctrl,
+.screen-desktop .chat-id,
+.screen-desktop .chat-tools,
+.screen-desktop .chat-tools > div,
+.screen-desktop .log-date,
+.screen-desktop .log-head,
+.screen-desktop .compose-tools,
+.screen-desktop .compose-actions,
+.screen-desktop .status {
+  display: flex;
+  align-items: center;
+}
+.screen-desktop .taskbar {
+  position: absolute;
+  left: 0;
+  top: 1830px;
+  width: 1080px;
+  height: 90px;
+  gap: 8px;
+  background: linear-gradient(#82beff, #1876ec 12%, #0755cc 18%, #1a56ce 62%, #2462d8 93%, #1337aa);
+  color: #fff;
+  box-shadow: 0 -2px 0 #1245a8;
+}
+.screen-desktop .start {
+  width: 191px;
+  height: 90px;
+  gap: 12px;
+  justify-content: center;
+  border-radius: 0 34px 34px 0;
+  background: linear-gradient(#9dc974, #40a842 20%, #328426 65%, #4db851 95%, #237028);
+  font-size: 42px;
+  font-weight: 700;
+  font-style: italic;
+  box-shadow:
+    inset -7px 0 8px #063c2677,
+    3px 0 4px #20385e;
+  text-shadow: 2px 3px 4px #205b26;
+}
+.screen-desktop .task {
+  padding-left: 16px;
+  width: 276px;
+  height: 70px;
+  border: 2px solid #3561bb;
+  border-radius: 8px;
+  gap: 14px;
+  background: linear-gradient(#60adff, #3186f4 23%, #307ffa 87%, #64a1f0);
+  box-shadow: 1px 1px 3px #073da7;
+  font-size: 32px;
+}
+.screen-desktop .task.active {
+  background: linear-gradient(170deg, #0a3e9e, #205ec9);
+  box-shadow: inset 2px 2px 4px #0e3672;
+}
+.screen-desktop .task-clock {
+  flex: 1;
+  gap: 15px;
+  justify-content: center;
+  height: 90px;
+  background: linear-gradient(#5cc4fb, #0e9ceb 22%, #098cdb 93%, #177cd2);
+  border-left: 3px solid #0963ac;
+  box-shadow: inset 3px 0 4px #579ef1;
+  font-size: 35px;
+  white-space: nowrap;
+}
+.screen-desktop .player-skin {
+  border: 3px solid #233852;
+  border-radius: 14px;
+  background: linear-gradient(170deg, #c7deef, #88a3b6 30%, #192d46 75%, #6f8194);
+  padding: 9px 11px;
+  box-shadow:
+    0 6px 13px #00215370,
+    inset 1px 2px 0 #effaff;
+}
+.screen-desktop .player-lcd {
+  justify-content: space-between;
+  padding: 0 19px;
+  height: 67px;
+  background: linear-gradient(#041324, #113840);
+  font-size: 30px;
+  border: 2px solid #93acc2;
+  border-radius: 6px;
+  color: #dcffea;
+}
+.screen-desktop .levels {
+  display: flex;
+  gap: 3px;
+  align-items: end;
+  height: 43px;
+}
+.screen-desktop .levels span {
+  width: 6px;
+  background: repeating-linear-gradient(to top, #86f8c9 0px 4px, #133738 4.1px 6px);
+}
+.screen-desktop .win-shell {
+  overflow: hidden;
+  border-radius: 21px 21px 14px 14px;
+  background: linear-gradient(140deg, #def3fd, #b8daf8);
+  box-shadow:
+    inset 0 0 0 3px #1967a2,
+    inset 0 0 0 6px #c3e8ff,
+    0 9px 28px #02295b7a;
+  position: absolute;
+  color: #1a3350;
+}
+.screen-desktop .win-shell.chat {
+  inset: 0;
+}
+.screen-desktop .win-bar {
+  padding: 0 15px;
+  gap: 15px;
+  background: linear-gradient(
+    #9edfff,
+    #469fe9 11%,
+    #2486dd 37%,
+    #1073c8 48%,
+    #318fe0 86%,
+    #66b6f5 95%,
+    #1061aa
+  );
+  box-shadow:
+    inset 0 3px 3px #e3faff,
+    inset 2px 0 4px #0460b2;
+  font-size: 34px;
+  color: white;
+  font-weight: 700;
+  text-shadow: 1px 2px 4px #005192;
+  white-space: nowrap;
+}
+.screen-desktop .guide .win-bar {
+  background: linear-gradient(#acc8ff, #699be4 14%, #30549c 65%, #193d80);
+}
+.screen-desktop .win-ctrl {
+  width: 47px;
+  height: 46px;
+  border-radius: 8px;
+  justify-content: center;
+  background: linear-gradient(135deg, #9edcff, #338bf2 47%, #1557bd);
+  border: 2px solid #e5f9ff;
+  box-shadow:
+    inset 0 2px 4px #fff7,
+    0 1px 3px #124479;
+}
+.screen-desktop .win-ctrl.min i {
+  width: 22px;
+  height: 5px;
+  margin-top: 17px;
+  background: white;
+}
+.screen-desktop .win-ctrl.max i {
+  width: 23px;
+  height: 22px;
+  border: 3px solid white;
+  border-top-width: 6px;
+}
+.screen-desktop .win-ctrl.close {
+  background: linear-gradient(135deg, #ffb198, #eb5625 48%, #c3260c);
+}
+.screen-desktop .win-ctrl.close i,
+.screen-desktop .win-ctrl.close i:after {
+  display: block;
+  height: 5px;
+  width: 30px;
+  border-radius: 2px;
+  background: white;
+  transform: rotate(45deg);
+}
+.screen-desktop .win-ctrl.close i:after {
+  content: '';
+  transform: rotate(90deg);
+}
+.screen-desktop .chat-id {
+  position: relative;
+  margin: 0 5px;
+  padding-left: 35px;
+  background: linear-gradient(160deg, #89cbff, #e1f7ff 67%, #abd4ff);
+  height: 182px;
+}
+.screen-desktop .guide .chat-id {
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 90% 10%, #2056a8 0, transparent 60%),
+    linear-gradient(123deg, #0b2043, #193069 57%, #433576);
+  color: white;
+  text-shadow: 0 2px 5px #052562;
+}
+.screen-desktop .status {
+  font-size: 32px;
+  font-weight: 400;
+  gap: 13px;
+  margin-left: 34px;
+  color: #124879;
+}
+.screen-desktop .guide .status {
+  color: #fff;
+}
+.screen-desktop .online-dot {
+  display: inline-block;
+  border-radius: 50%;
+  height: 22px;
+  width: 22px;
+  border: 1px solid #348441;
+  background: radial-gradient(circle at 35% 25%, white, #7feb63 29%, #25b447 60%, #107229);
+  box-shadow: 0 0 0 2px #fff9;
+}
+.screen-desktop .chat-tools,
+.screen-desktop .compose-tools {
+  background: linear-gradient(#f9fdff, #e9f8ff 36%, #cee8fc 83%, #b5d3eb);
+  margin: 0 6px;
+  border-top: 2px solid #ffffffcc;
+  border-bottom: 2px solid #83afd2;
+  color: #183960;
+}
+.screen-desktop .chat-tools {
+  height: 81px;
+  font-size: 34px;
+  justify-content: space-around;
+  padding: 0 5px;
+}
+.screen-desktop .chat-tools > div {
+  gap: 13px;
+}
+.screen-desktop .chat-tools span {
+  color: #4b6c8d;
+  font-size: 17px;
+  margin-top: 6px;
+}
+.screen-desktop .log {
+  height: 736px;
+  background: #fff;
+  margin: 0 12px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: inset 0 0 0 2px #7fadd1;
+}
+.screen-desktop .log-list {
+  top: 108px;
+  bottom: 20px;
+  left: 49px;
+  right: 55px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  position: absolute;
+}
+.screen-desktop .log-date {
+  position: absolute;
+  left: 71px;
+  top: 32px;
+  width: 800px;
+  height: 46px;
+  font-size: 32px;
+  justify-content: center;
+  gap: 23px;
+  color: #66829c;
+  font-variant-numeric: tabular-nums;
+}
+.screen-desktop .log-date i {
+  height: 2px;
+  flex: 1;
+  background: #dfe9ef;
+}
+.screen-desktop .log-head {
+  height: 54px;
+  gap: 23px;
+  font-size: 37px;
+  color: #815790;
+}
+.screen-desktop .log-head span {
+  font-size: 31px;
+  opacity: 0.92;
+  font-variant-numeric: tabular-nums;
+}
+.screen-desktop .author-peer {
+  color: #0658bf;
+}
+.screen-desktop .author-guide {
+  color: #384ca4;
+}
+.screen-desktop .author-me {
+  color: #087e54;
+}
+.screen-desktop .scroll {
+  position: absolute;
+  top: 3px;
+  right: 3px;
+  bottom: 3px;
+  width: 30px;
+  background: #e5edf8;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: space-between;
+  text-align: center;
+  gap: 4px;
+}
+.screen-desktop .scroll > div {
+  color: #416694;
+  font-size: 20px;
+  border-radius: 4px;
+  border: 2px solid #abc5e5;
+  background: linear-gradient(120deg, #f4faff, #bbd4f3);
+}
+.screen-desktop .scroll .drag {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(90deg, #cde2fa, #98b7df);
+  font-size: 32px;
+}
+.screen-desktop .compose-tools {
+  height: 75px;
+  gap: 35px;
+  padding: 0 31px;
+}
+.screen-desktop .compose-tools span {
+  margin-left: auto;
+  color: #1f5792;
+  font-size: 32px;
+}
+.screen-desktop .compose-input {
+  margin: 0 12px;
+  background: white;
+  box-shadow: inset 0 0 0 2px #77a1cb;
+  height: 252px;
+  font-size: 54px;
+  padding: 15px 35px;
+  line-height: 1.32;
+  color: #111a27;
+  line-break: strict;
+}
+.screen-desktop .compose-actions {
+  height: 108px;
+  padding: 0 34px;
+  gap: 20px;
+}
+.screen-desktop .win-button {
+  height: 65px;
+  padding: 6px 27px;
+  display: flex;
+  align-items: center;
+  font-size: 32px;
+  color: #0a2541;
+  border: 2px solid #467ca4;
+  background: linear-gradient(#fff, #e5f5ff 45%, #c6e1fb 52%, #dbf5ff);
+  box-shadow:
+    inset 0 0 0 2px white,
+    0 1px 2px #749dba;
+  border-radius: 7px;
+}
+.screen-desktop .send {
+  padding-right: 19px;
+}
+.screen-desktop .send span {
+  margin-left: 19px;
+  border-left: 1px solid #79a3c3;
+  padding-left: 14px;
+}
+.screen-desktop .chosen {
+  border-color: #165592;
+  box-shadow:
+    inset 0 0 0 3px #71c6fd,
+    0 1px 1px #568eb9;
+}
+.screen-desktop .title-controls {
+  margin-left: auto;
+  display: flex;
+  flex-shrink: 0;
+  gap: 6px;
+}
+.screen-desktop .cut {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-width: 0;
+}
+.screen-desktop .log-entry {
+  flex: none;
+  padding-bottom: 14px;
+}
+.screen-desktop .log-entry:last-child {
+  margin-bottom: auto;
+}
+.screen-desktop .log-entry:only-child {
+  padding-top: 35px;
+}
+.screen-desktop .log-text {
+  color: #101c2d;
+  padding-left: 28px;
+  line-height: 1.34;
+  font-size: 55px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  text-wrap: pretty;
+  line-break: strict;
+}
+.screen-desktop .log-text.highlight {
+  color: #9c3456;
+}
+.screen-desktop .empty {
+  color: #7891a5;
+  font-size: 39px;
+  text-align: center;
+  padding: 155px 28px 0;
+  margin-bottom: auto;
+  overflow-wrap: anywhere;
+}
+.screen-desktop .compose-input {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  justify-content: flex-end;
+  overflow-wrap: anywhere;
+}
+.screen-desktop .compose-input > span {
+  margin-bottom: auto;
+  flex: none;
+}
+.screen-desktop .task.active .cut {
+  font-weight: 700;
+}
+.screen-desktop .guide-star {
+  position: absolute;
+  border-radius: 50%;
+  background: white;
+  box-shadow: 0 0 8px #ccffff;
+}
